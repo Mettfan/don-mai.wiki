@@ -5,6 +5,6 @@ El proyecto se compone únicamente de dos módulos que encierra la lógica de am
 Aquí se encapsulan todas las directrices que mantienen la base de datos nutrida CORRECTAMENTE
 
 
-`/client`
+[`/client`](https://github.com/Mettfan/don-mai/wiki/FRONTEND-GENERAL)
 Acá se crean los servicios visuales para que el cliente pueda analizar y modificar los datos A SU GUSTO
 
