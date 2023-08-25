@@ -1,4 +1,4 @@
-# BIENVENIDO A LA WIKI DM!
+# BIENVENIDO A LA WIKI DM FRONTEND!
 Aquí encontrarás la información necesaria para navegar, agregar, y/o modificar cualquier parte del proyecto
 ***
 ## El proyecto se divide en distintas páginas: 
