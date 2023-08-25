@@ -1,11 +1,12 @@
 # BIENVENIDO A LA WIKI DM BACKEND!
 Aquí encontrarás la información necesaria para hacer peticiones a la API, agregar rutas, y/o modificar cualquier parte de las rutas ya existentes de ser necesario.
 ***
+## El objetivo de este conjunto de rutas es realizar distintas descripciones de la información contenida en las Tablas, regresando la información necesaria para la representación y muestreo de datos de acuerdo a la información necesitada por el Usuario
 ## El proyecto se divide en distintas rutas: 
 ***
 
 ### `/analytic: `
-El objetivo de este conjunto de rutas es realizar distintas descripciones de la información contenida en las Tablas, regresando la información necesaria para la representación y muestreo de datos de acuerdo a la información necesitada por el Usuario
+
 
 #### get
 `/analytic/mostSold `
