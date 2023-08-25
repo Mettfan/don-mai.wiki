@@ -20,7 +20,8 @@ Este apartado está diseñado para permitir editar un producto creado por el Usu
 
 ### /print/list
 Acá se pueden crear listas personalizadas con los productos deseados para posteriormente imprimirlas.
+***
+> Estas páginas centralizan la mayoría de los componentes en la carpeta [Components](https://github.com/Mettfan/don-mai/tree/main/client/src/Components) de [src](https://github.com/Mettfan/don-mai/tree/main/client/src)
 
-
-
+> Ver los demás Componentes en [App.js](https://github.com/Mettfan/don-mai/blob/main/client/src/App.js)
 
