@@ -74,17 +74,13 @@ Clonar el repositorio o hacer Fork.
 
 ## Contribución y Colaboración
 
-- Cómo contribuir con mejoras en la API y la aplicación cliente.
-- Pautas para presentar problemas y solicitudes de extracción.
-- Pautas de estilo de código y estructura del proyecto.
+- Cómo contribuir con mejoras en la API y la aplicación cliente:
+> - Contacta al creador de la App para ser agregado como Colaborador dentro de la plataforma
+- Pautas para presentar problemas y solicitudes de extracción:
+> - Cualquiera puede crear un [Issue](https://github.com/Mettfan/don-mai/issues) para poder conocer propuestas
+> - Ser Colaborador de la App para poder realizar PR
 
-## Recursos Adicionales
-
-- Enlaces a tutoriales sobre React y construcción de APIs.
-- Enlaces a documentación relevante de bibliotecas utilizadas.
 
 ## Contacto
-
-- Cómo ponerse en contacto con el equipo de desarrollo.
-- Enlaces a perfiles de redes sociales.
+- [LinkedIn](linkedin.com/in/cesar-yannick-fullstack-developer/) del Creador
 
