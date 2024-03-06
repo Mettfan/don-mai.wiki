@@ -4,18 +4,17 @@ Aquí encontrarás la información necesaria para hacer peticiones a la API, agr
 El objetivo de este conjunto de rutas es realizar distintas descripciones de la información contenida en las Tablas, regresando la información necesaria para la representación y muestreo de datos de acuerdo a la información necesitada por el Usuario
 ## El proyecto se divide en distintas rutas: 
 ***
-
-### `/analytic: `
-
+### `/user`
 
 #### get
-`/analytic/mostSold `
+>`/users`
+>
+#### post
+>`/users`
+>
+#### put
+>`/users`
 
-`/analytic/mostBought`
-
-`/analytic/income`
-
-`/analytic/outcome`
 
 ***
 
@@ -89,16 +88,18 @@ El objetivo de este conjunto de rutas es realizar distintas descripciones de la 
 >
 
 ***
+### `/analytic: `
 
-### `/user`
 
 #### get
->`/users`
->
-#### post
->`/users`
->
-#### put
->`/users`
+`/analytic/mostSold `
+
+`/analytic/mostBought`
+
+`/analytic/income`
+
+`/analytic/outcome`
+
+
 
 
