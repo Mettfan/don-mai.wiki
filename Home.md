@@ -41,7 +41,7 @@ Clonar el repositorio o hacer Fork.
 1. Instalar [Node.js](https://nodejs.org/es) y npm.
 2. Moverse en la terminal dentro de la carpeta
 
-`cd .\api\`
+`cd .\client\`
 
 3. Instalar las dependencias de la aplicación cliente.
 
