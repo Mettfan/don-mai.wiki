@@ -60,7 +60,6 @@ Clonar el repositorio o hacer Fork.
 
 ### API
 - [Descripción de las rutas (endpoints) disponibles](https://github.com/Mettfan/don-mai/wiki/BACKEND-GENERAL#el-proyecto-se-divide-en-distintas-rutas).
-- Ejemplos de solicitudes y respuestas.
 
 ### Aplicación Cliente
 - [Descripción de las características de la aplicación cliente](https://github.com/Mettfan/don-mai/wiki/FRONTEND-GENERAL#el-proyecto-se-divide-en-distintas-p%C3%A1ginas).
