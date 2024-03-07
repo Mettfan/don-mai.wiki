@@ -25,6 +25,7 @@ Al realizar una solicitud Post a la ruta `/users` se debe pasar por body la info
 * email
 * password
 * privileges
+
 Esta información debe ser encapsulada en un objeto `{user}` al pasarse por body
 > Ejemplo: POST `http://localhost:3001/users/`
 
@@ -34,9 +35,24 @@ Esta información debe ser encapsulada en un objeto `{user}` al pasarse por body
 "password": "123",
 "privileges": "user"
 }}`
+
+[Aquí](https://github.com/Mettfan/don-mai/blob/main/api/src/models/User.js) puedes consultar qué otros atributos de usuario pueden especificarse
 #### put
 >`/users`
 
+Las solicitudes Put para modificar los datos de un usuario se realizan de la siguiente manera:
+> Se debe pasar por Body los tres atributos:
+* findBy _(El atributo que se va a modificar)_
+* infoUpdated _(La información que reemplazará el dato anterior)_
+* id _(El id del usuario que será modificado)_
+
+> Ejemplo: PUT `http://localhost:3001/users/` 
+
+> BODY:  `{
+"findBy": "name",
+"infoUpdated": "Melina",
+"id": 2
+}`
 
 ***
 
@@ -72,7 +88,22 @@ Esta información debe ser encapsulada en un objeto `{user}` al pasarse por body
 >`/product/add/user`
 
 ***
+### `/ticket`
 
+#### get
+>`/Tickets`
+>
+>`/Tickets/search`
+>
+#### post
+>`/Tickets`
+>
+>`/Ticket/delete`
+>
+> `/Tickets/Total`
+>
+
+***
 ### `/sucursal`
 
 #### get
@@ -91,23 +122,6 @@ Esta información debe ser encapsulada en un objeto `{user}` al pasarse por body
 >
 #### put
 >`/sucursales`
-
-***
-
-### `/ticket`
-
-#### get
->`/Tickets`
->
->`/Tickets/search`
->
-#### post
->`/Tickets`
->
->`/Ticket/delete`
->
-> `/Tickets/Total`
->
 
 ***
 ### `/analytic: `
