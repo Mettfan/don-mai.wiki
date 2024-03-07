@@ -37,6 +37,8 @@ Clonar el repositorio o hacer Fork.
 
 `npm start`
 
+> Nota: En caso de error al iniciar la aplicación, revisar que esté creada la Base de Datos correctamente con el nombre `donmai` y que el archivo `.env` contenga los valores con que fue configurada esta DB.
+
 ### Aplicación Cliente
 1. Instalar [Node.js](https://nodejs.org/es) y npm.
 2. Moverse en la terminal dentro de la carpeta
@@ -68,8 +70,13 @@ Clonar el repositorio o hacer Fork.
 ## Preguntas Frecuentes (FAQ)
 
 1. ¿Cómo solucionar problemas al iniciar la API o la aplicación cliente?
+
+* > Es normal que al iniciar por primera vez salten un par de errores y no permitan levantar el server. Esto, debido a algunas librerías de menor impacto que fueron marcadas como `deprecated`, se debe forzar la instalación de dichas librerías usando `npm i --force`. De otra manera se deben retirar de `package.json`
+
 2. ¿Cómo agregar nuevas rutas a la aplicación cliente?
-3. Cómo agregar nuevas rutas a la API?
+* > Crea un Componente con en la carpeta destinada y colócalo en una `<Route>` de [App.js](https://github.com/Mettfan/don-mai/blob/main/client/src/App.js)
+
+3. ¿Cómo agregar nuevas rutas a la API?
 
 ## Contribución y Colaboración
 
