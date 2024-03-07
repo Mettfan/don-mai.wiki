@@ -9,18 +9,31 @@ El objetivo de este conjunto de rutas es realizar distintas descripciones de la 
 #### get
 >`/users`
 
-> Al realizar una solicitud Get a la ruta `/users`, sin parámetros, se devolverán todos los usuarios registrados en la DB. Si se quisiera obtener un usuario en específico, se necesitará pasar 3 parámetros: 
+Al realizar una solicitud Get a la ruta `/users`, sin parámetros, se devolverán todos los usuarios registrados en la DB. Si se quisiera obtener un usuario en específico, se necesitará pasar 3 parámetros: 
 * `filter`
 * `value`
 * `password`
-> Ejemplo: `http://localhost:3001/users/?filter=email&value=panfilo@donmay.com&password=alcachofa123`
+> Ejemplo: GET `http://localhost:3001/users/?filter=email&value=panfilo@donmay.com&password=alcachofa123`
 
 Esto nos devolverá la información del usuario en caso de existir, o nos devolverá la leyenda correspondiente si no existe el usuario o la contraseña es incorrecta
 
 
 #### post
 >`/users`
->
+Al realizar una solicitud Post a la ruta `/users` se debe pasar por body la información necesaria del usuario que se va a registrar. De manera obligatoria se tiene que pasar los siguientes datos:
+* name
+* email
+* password
+* privileges
+Esta información debe ser encapsulada en un objeto `{user}` al pasarse por body
+> Ejemplo: POST `http://localhost:3001/users/`
+
+> BODY: `{"user": {
+"name": "panfilo",
+"email": "panfiliti@okayama.com",
+"password": "123",
+"privileges": "user"
+}}`
 #### put
 >`/users`
 
