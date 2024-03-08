@@ -76,12 +76,15 @@ Clonar el repositorio o hacer Fork.
 2. ¿Cómo agregar nuevas rutas a la aplicación cliente?
 * > Crea un Componente con en la carpeta destinada y colócalo en una `<Route>` de [App.js](https://github.com/Mettfan/don-mai/blob/main/client/src/App.js)
 
+> NOTA: Si el componente es una vista principal como /home, /tickets, etc, y contiene componentes hijos que la integran: Se debe mover a la carpeta pages para facilitar la navegación en el desarrollo
+
+
 3. ¿Cómo agregar nuevas rutas a la API?
 * > Las rutas de acceso (_Endpoints_) se encuentran especificados para cada una de las tablas en la carpeta [`routes`](https://github.com/Mettfan/don-mai/tree/main/api/src/routes). Dependiendo la tabla en que se centra cada Endpoint, será agregado el Controller al archivo correspondiente, y se especificará su ruta.
 
 > [Ver Controllers disponibles](https://github.com/Mettfan/don-mai/tree/main/api/src/Controllers)
 
-> Ver Creando Controllers 
+> [Ver Creando Controllers](https://github.com/Mettfan/don-mai/wiki/Creando-controllers) 
 
 
 ## Contribución y Colaboración
