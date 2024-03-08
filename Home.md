@@ -77,6 +77,12 @@ Clonar el repositorio o hacer Fork.
 * > Crea un Componente con en la carpeta destinada y colócalo en una `<Route>` de [App.js](https://github.com/Mettfan/don-mai/blob/main/client/src/App.js)
 
 3. ¿Cómo agregar nuevas rutas a la API?
+* > Las rutas de acceso (_Endpoints_) se encuentran especificados para cada una de las tablas en la carpeta [`routes`](https://github.com/Mettfan/don-mai/tree/main/api/src/routes). Dependiendo la tabla en que se centra cada Endpoint, será agregado el Controller al archivo correspondiente, y se especificará su ruta.
+
+> [Ver Controllers disponibles](https://github.com/Mettfan/don-mai/tree/main/api/src/Controllers)
+
+> Ver Creando Controllers 
+
 
 ## Contribución y Colaboración
 
