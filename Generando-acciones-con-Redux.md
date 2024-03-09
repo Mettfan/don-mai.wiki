@@ -1,0 +1,26 @@
+Para crear acciones que cambien el estado global y poder ver esos cambios en tiempo real se necesita realizar algo de código en la carpeta [`features`](https://github.com/Mettfan/don-mai/tree/main/client/src/features)
+
+Aquí se encuentran los _reducers_ de cada acción. Se debe cambiar el nombre de la función exportada de acuerdo al conjunto de variables que va a modificar 
+> Ejemplo de [userSlice](https://github.com/Mettfan/don-mai/blob/main/client/src/features/users/userSlice.js):
+
+
+![image](https://github.com/Mettfan/don-mai/assets/65836423/38161e8b-18b2-4175-be1e-cdea16ddba63)
+
+> Si el reducer no necesita realizar ninguna petición a la API, se colocará en `reducers`:
+
+![image](https://github.com/Mettfan/don-mai/assets/65836423/d16e144e-7788-40ba-b08a-fcdfcff78987)
+
+> En caso contrario se colocarán los tres estados esenciales de la petición para manejar la solicitud a la API en `extraReducers`
+* Pendiente
+* Exitosa 
+* Rechazada
+
+![image](https://github.com/Mettfan/don-mai/assets/65836423/2b6bc7da-fb54-4e03-bba8-723300d0a5e1)
+
+Estos reducers nos permitirán configurar el estado global de acuerdo a la respuesta del servidor.
+
+Dicha respuesta es extraída de las acciones. 
+
+Aquí se decide si se pasan los datos por parámetros o por `body` de acuerdo al tipo de solicitud generada por `axios`.
+
+![image](https://github.com/Mettfan/don-mai/assets/65836423/a7e0b92f-6495-4e92-b11c-877b1a07bfaa)
