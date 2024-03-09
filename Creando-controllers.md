@@ -23,5 +23,5 @@ En este caso, se exporta a [ticket.js](https://github.com/Mettfan/don-mai/blob/m
 
 
 Si se desea crear una Tabla y por consiguiente, crear rutas nuevas: 
-* Ver Crear Tabla 
-* Ver Configuración de Rutas
+* [Ver Creando Tabla](https://github.com/Mettfan/don-mai/wiki/Creando-Tabla) 
+* [Ver Configuración de Rutas](https://github.com/Mettfan/don-mai/wiki/Creando-Tabla#configuraci%C3%B3n-de-rutas)
