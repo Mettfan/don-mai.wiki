@@ -80,7 +80,7 @@ Clonar el repositorio o hacer Fork.
 
 
 3. ¿Cómo agregar nuevas rutas a la API?
-* > Las rutas de acceso (_Endpoints_) se encuentran especificados para cada una de las tablas en la carpeta [`routes`](https://github.com/Mettfan/don-mai/tree/main/api/src/routes). Dependiendo la tabla en que se centra cada Endpoint, será agregado el Controller al archivo correspondiente, y se especificará su ruta.
+* > Las rutas de acceso (_Endpoints_) se encuentran especificados para cada una de las tablas en la carpeta [`routes`](https://github.com/Mettfan/don-mai/tree/main/api/src/routes). Dependiendo la tabla en que se centra cada Endpoint, será agregado el Controller al archivo correspondiente, y se especificará su ruta dentro de [`Controllers`](https://github.com/Mettfan/don-mai/tree/main/api/src/Controllers).
 
 > [Ver Controllers disponibles](https://github.com/Mettfan/don-mai/tree/main/api/src/Controllers)
 
