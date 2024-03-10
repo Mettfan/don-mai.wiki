@@ -8,8 +8,11 @@ Importarlo en conjunto con el `dispatch`
 
 `import { editOneUser } from '../../../features/users/userSlice'`
 
+`function UserDetail(props) {`
 
-Y ejecutarlo en cualquier parte que se necesite: 
+    `let dispatch = useDispatch()}
+
+Y ejecutarlo en cualquier Componente que se necesite: 
 
 `    let changeProfileImage = (url) => {`
 
@@ -18,6 +21,8 @@ Y ejecutarlo en cualquier parte que se necesite:
         dispatch(editOneUser({id: user.id, findBy: 'image', infoUpdated: url}))
 
     }
+
+
 
 
 
