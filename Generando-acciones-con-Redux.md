@@ -30,3 +30,5 @@ Los valores que se pasan a esta función son los valores que se usarán para la 
 Cada una de estas funciones serán exportadas más abajo para ser usada en cualquier componente deseado.
 
 ![image](https://github.com/Mettfan/don-mai/assets/65836423/2db5e64b-6730-4c15-9e84-a43e51935fe0)
+
+> [Ver Llamada en un Componente](https://github.com/Mettfan/don-mai/wiki/Llamada-en-un-Componente)
