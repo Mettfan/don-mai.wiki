@@ -24,3 +24,9 @@ Dicha respuesta es extraída de las acciones.
 Aquí se decide si se pasan los datos por parámetros o por `body` de acuerdo al tipo de solicitud generada por `axios`.
 
 ![image](https://github.com/Mettfan/don-mai/assets/65836423/a7e0b92f-6495-4e92-b11c-877b1a07bfaa)
+
+Los valores que se pasan a esta función son los valores que se usarán para la petición a la API y se colocarán en el lugar correcto de dicha función 
+
+Cada una de estas funciones serán exportadas más abajo para ser usada en cualquier componente deseado.
+
+![image](https://github.com/Mettfan/don-mai/assets/65836423/2db5e64b-6730-4c15-9e84-a43e51935fe0)
