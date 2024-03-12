@@ -65,7 +65,6 @@ Clonar el repositorio o hacer Fork.
 
 ### Aplicación Cliente
 - [Descripción de las características de la aplicación cliente](https://github.com/Mettfan/don-mai/wiki/FRONTEND-GENERAL#el-proyecto-se-divide-en-distintas-p%C3%A1ginas).
-- Vistas
 
 ## Preguntas Frecuentes (FAQ)
 
